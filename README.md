@@ -82,7 +82,7 @@ java Main
 - To understand file handling and permanent data storage.
 - To improve problem-solving and programming skills.
 
-## 👩‍💻 Developer
+##  Developer
 
 **Noor Jahan**
 
